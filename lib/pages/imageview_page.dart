@@ -13,8 +13,8 @@ class ImageviewPage extends StatelessWidget {
             mainAxisAlignment: MainAxisAlignment.start,
             children: [
               ClipOval(
-                child: Image.asset(
-                  'assets/images/iron_man.jpeg',
+                child: Image.network(
+                  'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Spider-Man.jpg/1280px-Spider-Man.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
                   width: 180,
                   height: 180,
                   fit: BoxFit.cover,

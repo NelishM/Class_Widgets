@@ -13,12 +13,13 @@ class FlexibleExpandedPage extends StatelessWidget {
           children: [
             Container(
               width: double.infinity,
-              height: 800,
+              height: 400,
               color: Colors.yellow,
               child: const Center(child: Text('1')),
             ),
 
             Flexible(
+              fit: FlexFit.loose,
               child: Container(
               width: double.infinity,
               height: 300,

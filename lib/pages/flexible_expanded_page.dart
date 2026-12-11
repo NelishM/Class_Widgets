@@ -11,21 +11,37 @@ class FlexibleExpandedPage extends StatelessWidget {
       body: SafeArea(
         child: Column(
           children: [
-            Container(
-              width: double.infinity,
-              height: 400,
-              color: Colors.yellow,
-              child: const Center(child: Text('1')),
+            Flexible(
+              flex:2,
+              child: GestureDetector(
+                onTap: (){
+                  ScaffoldMessenger.of(context).showSnackBar(
+                    const SnackBar(
+                      content: Text('Hello world'),
+                    duration: Duration(seconds: 3),
+                    )
+                  );
+                },
+                child: Container(
+                  width: double.infinity,
+                  color: Colors.yellow,
+                  child: const Center(child: Text('1',style: TextStyle(fontSize: 50))),
+                ),
+              ),
             ),
 
             Flexible(
-              fit: FlexFit.loose,
-              child: Container(
-              width: double.infinity,
-              height: 300,
-              color: Colors.red,
-              child: const Center(child: Text('Second Container')),
-            ),
+              flex: 3,
+              child: GestureDetector(
+                onTap: (){
+                  print('container 2 is tab');
+                },
+                child: Container(
+                width: double.infinity,
+                color: Colors.red,
+                child: const Center(child: Text('2',style: TextStyle(fontSize: 50),)),
+                            ),
+              ),
             )
           ],
         ),

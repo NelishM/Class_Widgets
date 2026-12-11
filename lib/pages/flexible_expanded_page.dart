@@ -18,7 +18,7 @@ class FlexibleExpandedPage extends StatelessWidget {
                   ScaffoldMessenger.of(context).showSnackBar(
                     const SnackBar(
                       backgroundColor: Colors.green,
-                      content: Text('I am container Rix'),
+                      content: Text('I am container Rix maharjan prajapati'),
                     duration: Duration(seconds: 2),
                     behavior: SnackBarBehavior.floating,
                     )

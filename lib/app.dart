@@ -1,5 +1,5 @@
 
-import 'package:flutter_widgets/pages/imageview_page.dart';
+import 'package:flutter_widgets/pages/flexible_expanded_page.dart';
 import 'package:material_ui/material_ui.dart';
 
 class MyApp extends StatelessWidget {
@@ -9,7 +9,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return const MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: ImageviewPage(),
+      home: FlexibleExpandedPage(),
     );
   }
 }

@@ -17,8 +17,10 @@ class FlexibleExpandedPage extends StatelessWidget {
                 onTap: (){
                   ScaffoldMessenger.of(context).showSnackBar(
                     const SnackBar(
-                      content: Text('Hello world'),
-                    duration: Duration(seconds: 3),
+                      backgroundColor: Colors.green,
+                      content: Text('I am container 1'),
+                    duration: Duration(seconds: 2),
+                    behavior: SnackBarBehavior.floating,
                     )
                   );
                 },
@@ -34,7 +36,14 @@ class FlexibleExpandedPage extends StatelessWidget {
               flex: 3,
               child: GestureDetector(
                 onTap: (){
-                  print('container 2 is tab');
+                  ScaffoldMessenger.of(context).showSnackBar(
+                    const SnackBar(
+                      backgroundColor: Colors.red,
+                      content: Text('I am container 2'),
+                    duration: Duration(seconds: 2),
+                    behavior: SnackBarBehavior.floating,
+                    )
+                  );
                 },
                 child: Container(
                 width: double.infinity,

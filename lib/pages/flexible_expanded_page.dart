@@ -15,15 +15,17 @@ class FlexibleExpandedPage extends StatelessWidget {
               width: double.infinity,
               height: 700,
               color: Colors.yellow,
-              child: const Center(child: Text('First Container')),
+              child: const Center(child: Text('1')),
             ),
 
-            Container(
+            Flexible(
+              child: Container(
               width: double.infinity,
               height: 300,
               color: Colors.red,
               child: const Center(child: Text('Second Container')),
             ),
+            )
           ],
         ),
       ),

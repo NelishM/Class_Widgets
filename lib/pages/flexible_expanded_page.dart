@@ -1,5 +1,6 @@
-import 'package:flutter/widgets.dart';
 import 'package:material_ui/material_ui.dart';
+
+import '../utils/my_snackbar.dart';
 
 class FlexibleExpandedPage extends StatelessWidget {
   const FlexibleExpandedPage({super.key});
@@ -12,46 +13,34 @@ class FlexibleExpandedPage extends StatelessWidget {
         child: Column(
           children: [
             Flexible(
-              flex:2,
+              flex: 2,
               child: GestureDetector(
-                onTap: (){
-                  ScaffoldMessenger.of(context).showSnackBar(
-                    const SnackBar(
-                      backgroundColor: Colors.green,
-                      content: Text('I am container Rix maharjan prajapati'),
-                    duration: Duration(seconds: 2),
-                    behavior: SnackBarBehavior.floating,
-                    )
+                onTap: () {
+                  showMySnackBar(
+                    context: context,
+                    message: 'I am container Rix maharjan prajapati',
                   );
                 },
                 child: Container(
                   width: double.infinity,
                   color: Colors.yellow,
-                  child: const Center(child: Text('1',style: TextStyle(fontSize: 50))),
+                  child: const Center(
+                    child: Text('1', style: TextStyle(fontSize: 50)),
+                  ),
                 ),
               ),
             ),
 
             Flexible(
               flex: 3,
-              child: GestureDetector(
-                onTap: (){
-                  ScaffoldMessenger.of(context).showSnackBar(
-                    const SnackBar(
-                      backgroundColor: Colors.red,
-                      content: Text('I am container 2'),
-                    duration: Duration(seconds: 2),
-                    behavior: SnackBarBehavior.floating,
-                    )
-                  );
-                },
-                child: Container(
+              child: Container(
                 width: double.infinity,
                 color: Colors.red,
-                child: const Center(child: Text('2',style: TextStyle(fontSize: 50),)),
-                            ),
+                child: const Center(
+                  child: Text('2', style: TextStyle(fontSize: 50)),
+                ),
               ),
-            )
+            ),
           ],
         ),
       ),

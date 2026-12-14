@@ -15,7 +15,7 @@ class RowColumnPage extends StatelessWidget {
         child: Column(
           children: [
             SizedBox(
-              height: 90,
+              height: 60,
               child: Row(
                 children: [
                   Expanded(
